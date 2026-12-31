@@ -22,7 +22,7 @@
     "dist"
   ],
   "engines": {
-    "node": ">=18.0.0"
+    "node": "^22.0.0 || ^24.0.0 || >=26.0.0"
   },
   "packageManager": "pnpm@12.31.0",
   "scripts": {

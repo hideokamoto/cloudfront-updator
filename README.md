@@ -27,7 +27,7 @@ npm install cloudfront-updator
 
 ## Requirements
 
-- Node.js >= 18.0.0
+- Node.js 22.x, 24.x, or 26.x and later ([end-of-life](https://nodejs.org/en/about/previous-releases) versions are not supported)
 - AWS SDK v3 credentials configured
 
 ## Usage
